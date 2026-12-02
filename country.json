@@ -1,0 +1,516 @@
+{
+  "name": "Netherlands",
+  "slug": "netherlands",
+  "iso2": "NL",
+  "accent": "#AE1C28",
+  "capital": "Amsterdam",
+  "officialName": "Kingdom of the Netherlands",
+  "tagline": "Rijksdienst desks for the Jetten cabinet and the gemeenten",
+  "population": "About 18 million",
+  "departmentsOnline": 8,
+  "languages": [
+    "Dutch",
+    "English"
+  ],
+  "heroVariant": "banner",
+  "valueProps": [
+    "Follows the Jetten cabinet sworn on 23 February 2026, with Yeşilgöz and Van den Brink as deputies",
+    "Names Belastingdienst, DUO, IND, UWV, SVB and RDW instead of generic counters",
+    "Routes by province and gemeente, from Groningen to Limburg"
+  ],
+  "priorityServices": [
+    "vws",
+    "ocw",
+    "financien",
+    "jenv",
+    "szw",
+    "ienw"
+  ],
+  "nationalFocus": "Gemeente counters plus the Jetten cabinet's ministries and the agencies that actually hold DigiD, toeslagen, and DUO files.",
+  "geo": {
+    "levels": [
+      "Province",
+      "Municipality",
+      "District"
+    ],
+    "regions": [
+      {
+        "name": "Noord-Holland",
+        "districts": [
+          {
+            "name": "Amsterdam",
+            "areas": [
+              "Centrum",
+              "Nieuw-West"
+            ]
+          },
+          {
+            "name": "Haarlem",
+            "areas": [
+              "Centrum",
+              "Schalkwijk"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Zuid-Holland",
+        "districts": [
+          {
+            "name": "Rotterdam",
+            "areas": [
+              "Feijenoord",
+              "Hillegersberg-Schiebroek"
+            ]
+          },
+          {
+            "name": "Den Haag",
+            "areas": [
+              "Centrum",
+              "Escamp"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Groningen",
+        "districts": [
+          {
+            "name": "Groningen",
+            "areas": [
+              "Centrum",
+              "Oosterparkwijk"
+            ]
+          },
+          {
+            "name": "Eemsdelta",
+            "areas": [
+              "Delfzijl",
+              "Appingedam"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Limburg",
+        "districts": [
+          {
+            "name": "Maastricht",
+            "areas": [
+              "Centrum",
+              "Wyck"
+            ]
+          },
+          {
+            "name": "Venlo",
+            "areas": [
+              "Centrum",
+              "Blerick"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary constitutional monarchy. The Council of Ministers is accountable to the States General, and the King is head of state.",
+  "executive": "King Willem-Alexander is head of state. Rob Jetten has been Prime Minister since the Jetten cabinet was sworn in on 23 February 2026, a D66–VVD–CDA minority cabinet. Deputy prime ministers are Dilan Yeşilgöz and Bart van den Brink. Checked 2 December 2026.",
+  "repoDescription": "Netherlands citizen desk for the Jetten cabinet and the rijksdienst, including the Belastingdienst, DUO, the IND, and gemeenten from Amsterdam to Maastricht.",
+  "sources": [
+    "https://www.rijksoverheid.nl/",
+    "https://en.wikipedia.org/wiki/Jetten_cabinet"
+  ],
+  "ministries": [
+    {
+      "slug": "vws",
+      "name": "Ministerie van Volksgezondheid, Welzijn en Sport",
+      "icon": "HeartPulse",
+      "description": "Ministry of Health, Welfare and Sport, the standing department for care, public health and the CAK, under the Jetten cabinet.",
+      "services": [
+        {
+          "name": "Zorgverzekering check",
+          "description": "Check how a basic health-insurance question is handled and when the CAK, not the gemeente, is the right desk."
+        },
+        {
+          "name": "CAK own-contribution question",
+          "description": "Ask the CAK about an own contribution for long-term care charged to a household."
+        },
+        {
+          "name": "GGD outbreak enquiry",
+          "description": "Ask the municipal health service, via the ministry's public-health frame, what a local outbreak notice requires of a school or employer."
+        }
+      ],
+      "commonIssues": [
+        "Insurance number not accepted by the hospital",
+        "Contribution bill still uses an old address",
+        "Notice does not name the gemeente"
+      ],
+      "documentTips": [
+        "Bring the citizen-service number and the insurer policy number.",
+        "Quote the CAK reference on the bill and the gemeente of residence."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Check a basic health-insurance question",
+          "steps": [
+            {
+              "title": "Start with the BSN",
+              "body": "The health desk will not open a file on a name alone."
+            },
+            {
+              "title": "Quote the CAK number",
+              "body": "A phone photo of the bill is not enough if the reference line is cut off."
+            },
+            {
+              "title": "Name the GGD region",
+              "body": "Amsterdam and Rotterdam do not share one GGD file."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "ocw",
+      "name": "Ministerie van Onderwijs, Cultuur en Wetenschap",
+      "icon": "GraduationCap",
+      "description": "Ministry of Education, Culture and Science, the department over DUO for student finance, diplomas and culture funds.",
+      "services": [
+        {
+          "name": "DUO student-finance application",
+          "description": "Apply for student finance through DUO for a programme at a funded institution."
+        },
+        {
+          "name": "Diploma verification",
+          "description": "Ask DUO to verify a Dutch diploma for an employer or a foreign authority."
+        },
+        {
+          "name": "Culture-fund eligibility",
+          "description": "Check whether a maker in a gemeente can apply to a culture scheme the ministry funds."
+        }
+      ],
+      "commonIssues": [
+        "DUO rejects the enrolment because the institution code is wrong",
+        "Verification name differs from the passport",
+        "Scheme closed for the province"
+      ],
+      "documentTips": [
+        "The citizen-service number and the enrolment proof must match.",
+        "Quote the diploma number and the year."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Apply for DUO student finance",
+          "steps": [
+            {
+              "title": "Confirm the institution code",
+              "body": "MBO, HBO and university codes are not interchangeable."
+            },
+            {
+              "title": "Use the name on the diploma",
+              "body": "A later deed-poll name needs the change document attached."
+            },
+            {
+              "title": "Read the scheme text",
+              "body": "A municipal culture prize is not the same file as a state culture fund."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "financien",
+      "name": "Ministerie van Financiën",
+      "icon": "Receipt",
+      "description": "Ministry of Finance, which directs the Belastingdienst for income tax, toeslagen and the business tax number.",
+      "services": [
+        {
+          "name": "Toeslag application",
+          "description": "Apply for a toeslag such as rent or care allowance through the Belastingdienst."
+        },
+        {
+          "name": "Aangifte income-tax query",
+          "description": "Ask the Belastingdienst about an income-tax assessment for a named year."
+        },
+        {
+          "name": "Omzetbelasting number",
+          "description": "Register a business for turnover tax with the Belastingdienst."
+        }
+      ],
+      "commonIssues": [
+        "Toeslag stopped after a household change was not reported",
+        "Assessment uses a DigiD that the taxpayer can no longer open",
+        "KVK extract name differs from the bank account"
+      ],
+      "documentTips": [
+        "The BSN of each household member is required.",
+        "Have the assessment number from the last letter."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Apply for a toeslag",
+          "steps": [
+            {
+              "title": "List the household",
+              "body": "A toeslag follows who lives at the address, not only who pays the rent."
+            },
+            {
+              "title": "Quote the year",
+              "body": "The service will not discuss every year in one file."
+            },
+            {
+              "title": "Start from the KVK",
+              "body": "The tax number is not issued before the business is in the trade register."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "jenv",
+      "name": "Ministerie van Justitie en Veiligheid",
+      "icon": "Scale",
+      "description": "Ministry of Justice and Security, covering the IND, the police certificate of conduct, and the public-prosecution chain.",
+      "services": [
+        {
+          "name": "IND residence-document status",
+          "description": "Check the status of a residence document with the Immigration and Naturalisation Service."
+        },
+        {
+          "name": "VOG certificate of conduct",
+          "description": "Apply for a Verklaring Omtrent het Gedrag for a job or a visa."
+        },
+        {
+          "name": "Court-fine payment reference",
+          "description": "Ask how a OM-afdoening or court fine should be paid and quoted."
+        }
+      ],
+      "commonIssues": [
+        "V-number missing from the enquiry",
+        "VOG purpose code does not match the employer letter",
+        "Payment posted without the CJIB reference"
+      ],
+      "documentTips": [
+        "The passport biographic page and the V-number are both needed.",
+        "The employer or authority letter must state the purpose."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Check an IND residence file",
+          "steps": [
+            {
+              "title": "Use the V-number",
+              "body": "A gemeente visitor number is not the IND file number."
+            },
+            {
+              "title": "Match the purpose code",
+              "body": "A volunteer VOG is not accepted for a job that asked for a different screen."
+            },
+            {
+              "title": "Pay against the CJIB number",
+              "body": "The ministry cannot match a payment that has no reference."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "szw",
+      "name": "Ministerie van Sociale Zaken en Werkgelegenheid",
+      "icon": "HandHeart",
+      "description": "Ministry of Social Affairs and Employment, the department over UWV benefits and the SVB for AOW and child benefit.",
+      "services": [
+        {
+          "name": "UWV benefit question",
+          "description": "Ask UWV about an unemployment or sickness benefit already in payment."
+        },
+        {
+          "name": "SVB AOW start",
+          "description": "Ask the Social Insurance Bank when an AOW pension can start."
+        },
+        {
+          "name": "Kindgebonden budget pointer",
+          "description": "See whether a child-related payment sits with the Belastingdienst toeslagen or with the SVB."
+        }
+      ],
+      "commonIssues": [
+        "Benefit cut because hours were reported late",
+        "AOW letter sent to an old gemeente",
+        "Family applied to the wrong body"
+      ],
+      "documentTips": [
+        "Keep the employer letter and the BSN with the question.",
+        "The SVB needs the BSN and the date of birth as in the BRP."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Ask UWV about a benefit",
+          "steps": [
+            {
+              "title": "Quote the UWV file",
+              "body": "The gemeente social-assistance file is a different number."
+            },
+            {
+              "title": "Confirm the BRP address",
+              "body": "The pension letter follows the personal-records address."
+            },
+            {
+              "title": "Pick one body",
+              "body": "Filing both without saying which decision you dispute creates two files."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ienw",
+      "name": "Ministerie van Infrastructuur en Waterstaat",
+      "icon": "Ship",
+      "description": "Ministry of Infrastructure and Water Management, over RDW vehicle records, Rijkswaterstaat and water authorities.",
+      "services": [
+        {
+          "name": "RDW vehicle registration",
+          "description": "Check or transfer a vehicle registration at RDW."
+        },
+        {
+          "name": "Driving-licence renewal",
+          "description": "Renew a Dutch driving licence through the gemeente, under this ministry's rules."
+        },
+        {
+          "name": "Water-authority tax question",
+          "description": "Ask which waterschap assesses a household and how to read the assessment."
+        }
+      ],
+      "commonIssues": [
+        "Kenteken still in the seller's name",
+        "Licence renewal refused because the BRP photo is too old",
+        "Assessment covers a plot the owner has sold"
+      ],
+      "documentTips": [
+        "The transfer needs the tenaamstellingscode.",
+        "The gemeente tells you whether a new photo and the old licence are required."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Transfer a vehicle at RDW",
+          "steps": [
+            {
+              "title": "Use the kenteken",
+              "body": "A chassis photo is not a substitute for the code on the card."
+            },
+            {
+              "title": "Book the gemeente",
+              "body": "RDW does not run a separate photo counter for ordinary renewals."
+            },
+            {
+              "title": "Match the waterschap",
+              "body": "Rijkswaterstaat and the waterschap are not the same desk."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "bzk",
+      "name": "Ministerie van Binnenlandse Zaken en Koninkrijksrelaties",
+      "icon": "Landmark",
+      "description": "Ministry of the Interior and Kingdom Relations, responsible for DigiD, the BRP population register and the gemeenten.",
+      "services": [
+        {
+          "name": "DigiD activation",
+          "description": "Activate or recover DigiD so other ministries' desks can see the same person."
+        },
+        {
+          "name": "BRP extract",
+          "description": "Request a BRP extract from the gemeente of residence."
+        },
+        {
+          "name": "Municipal objection",
+          "description": "Lodge an objection against a gemeente decision that this ministry's framework covers, such as a BRP refusal."
+        }
+      ],
+      "commonIssues": [
+        "DigiD app will not activate on the new phone",
+        "Extract still shows a partner who moved out",
+        "Objection filed after the deadline on the decision"
+      ],
+      "documentTips": [
+        "The activation needs the BSN and a document the BRP already holds.",
+        "Report the move to the gemeente before you order the extract."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Activate DigiD",
+          "steps": [
+            {
+              "title": "Recover before you file",
+              "body": "Toeslagen and DUO both stop if DigiD is locked."
+            },
+            {
+              "title": "Order it from the right gemeente",
+              "body": "Amsterdam will not print a Rotterdam BRP extract."
+            },
+            {
+              "title": "Use the date on the letter",
+              "body": "A phone call does not extend the objection period."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "lvvn",
+      "name": "Ministerie van Landbouw, Visserij, Voedselzekerheid en Natuur",
+      "icon": "Fish",
+      "description": "Ministry of Agriculture, Fisheries, Food Security and Nature, the department for NVWA food safety, farms and nature permits.",
+      "services": [
+        {
+          "name": "NVWA food-business registration",
+          "description": "Register a food business with the Netherlands Food and Consumer Product Safety Authority."
+        },
+        {
+          "name": "Animal-movement report",
+          "description": "Report a livestock movement the identification rules require."
+        },
+        {
+          "name": "Nature-permit pre-check",
+          "description": "Ask whether work near a protected site needs a nature permit before the gemeente grants a building permit."
+        }
+      ],
+      "commonIssues": [
+        "Registration missing the KVK number",
+        "Movement rejected because the UBN is wrong",
+        "Pre-check sent without a map"
+      ],
+      "documentTips": [
+        "The KVK extract and the production address must match.",
+        "Use the holding number issued for that location."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Register a food business with the NVWA",
+          "steps": [
+            {
+              "title": "Name the establishment",
+              "body": "A home address and a production address are filed separately if they differ."
+            },
+            {
+              "title": "Quote the UBN",
+              "body": "A provincie name is not a holding number."
+            },
+            {
+              "title": "Wait for the written view",
+              "body": "A gemeente desk cannot invent the nature answer."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
